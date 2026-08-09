@@ -1,0 +1,6 @@
+interface:
+  display_name: "Thinking Partner"
+  short_description: "Collaborative decisions, one choice at a time"
+  default_prompt: "Use $thinking-partner to help me choose a birthday gift."
+policy:
+  allow_implicit_invocation: false
